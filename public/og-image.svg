@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141619"/>
+      <stop offset="100%" stop-color="#1c1f24"/>
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="60%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <circle cx="1050" cy="110" r="140" fill="url(#accentGradient)" opacity="0.08"/>
+  <circle cx="130" cy="520" r="160" fill="url(#accentGradient)" opacity="0.06"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" stroke="#323741" stroke-width="2" fill="none"/>
+
+  <g transform="translate(105, 130)">
+    <path d="M16 2L4 10v12l12 8 12-8V10L16 2z" fill="url(#titleGradient)" transform="scale(2.4)"/>
+    <path d="M16 6l8 4.5v11l-8 5.5-8-5.5v-11L16 6z" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" transform="scale(2.4)"/>
+    <circle cx="16" cy="16" r="4" fill="rgba(255,255,255,0.25)" transform="scale(2.4)"/>
+  </g>
+
+  <text x="215" y="185" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="44" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5">4気筒変態名車と DIY維持費ハックラボ</text>
+  <text x="215" y="242" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="23" fill="#d1d5db" font-weight="500">4気筒名車のDIY整備・手洗い洗車・車検＆保険見直し実録</text>
+
+  <g transform="translate(110, 315)">
+    <rect x="0" y="0" width="230" height="44" rx="22" fill="#272b33" stroke="#f97316" stroke-width="1.5"/>
+    <text x="115" y="28" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="16" font-weight="700" fill="#fb923c" text-anchor="middle">コペン整備・カスタム</text>
+
+    <rect x="250" y="0" width="230" height="44" rx="22" fill="#272b33" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="365" y="28" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="16" font-weight="700" fill="#4ade80" text-anchor="middle">車検・保険・保安基準</text>
+
+    <rect x="500" y="0" width="220" height="44" rx="22" fill="#272b33" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="610" y="28" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="16" font-weight="700" fill="#fbbf24" text-anchor="middle">手洗い洗車・ケア</text>
+
+    <rect x="740" y="0" width="230" height="44" rx="22" fill="#272b33" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="855" y="28" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="16" font-weight="700" fill="#fdba74" text-anchor="middle">サンバー研究・探索</text>
+  </g>
+
+  <text x="600" y="485" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="20" fill="#9ca3af" text-anchor="middle" font-weight="600">car-diy-lab.pages.dev</text>
+  <text x="600" y="525" font-family="'Noto Sans JP', system-ui, sans-serif" font-size="16" fill="#9ca3af" text-anchor="middle">法令順守・保安基準適合と安全第一のオーナー実録メディア</text>
+</svg>
